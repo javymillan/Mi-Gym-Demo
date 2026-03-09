@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #aaff00;
+  --color-bg-dark: #0f1108;
+  --color-card-dark: #161d0a;
+  --color-bg-light: #f1f5f9;
+  --color-card-light: #ffffff;
+  --color-text-dark: #f1f5f9;
+  --color-text-light: #0f172a;
+}
+
+body {
+  background-color: var(--color-bg-dark);
+  color: var(--color-text-dark);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.light body {
+  background-color: var(--color-bg-light);
+  color: var(--color-text-light);
+}
+
+.light .bg-bg-dark {
+  background-color: var(--color-bg-light);
+}
+
+.light .bg-card-dark {
+  background-color: var(--color-card-light);
+  border-color: #cbd5e1;
+}
+
+.light .text-slate-100, .light .text-white {
+  color: #1e293b;
+}
+
+.light .text-slate-400, .light .text-slate-500 {
+  color: #475569;
+}
+
+.light .bg-slate-900, .light .bg-slate-800 {
+  background-color: #e2e8f0;
+}
+
+.light .border-primary\/10, .light .border-primary\/20, .light .border-slate-800, .light .border-slate-700 {
+  border-color: #cbd5e1;
+}
+
+.light .bg-bg-dark\/50, .light .bg-bg-dark\/80 {
+  background-color: rgba(241, 245, 249, 0.8);
+}
+
+.light .bg-primary\/5, .light .bg-primary\/10 {
+  background-color: rgba(61, 91, 0, 0.08);
+}
+
+.light .bg-slate-900\/40, .light .bg-slate-900\/50, .light .bg-slate-900\/60, .light .bg-slate-900\/70, .light .bg-slate-900\/80 {
+  background-color: #ffffff;
+  border-color: #cbd5e1;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+}
+
+.light .bg-slate-800\/30, .light .bg-slate-800\/40, .light .bg-slate-800\/50 {
+  background-color: #f8fafc;
+}
+
+.light .text-slate-200, .light .text-slate-300 {
+  color: #334155;
+}
+
+.light .text-primary {
+  color: #4d7c0f; /* Darker green for light mode contrast */
+}
+
+.light .bg-primary {
+  background-color: #4d7c0f;
+  color: #ffffff;
+}
+
+.light .border-primary {
+  border-color: #4d7c0f;
+}
+
+.light .bg-primary\/20 {
+  background-color: rgba(77, 124, 15, 0.15);
+  color: #4d7c0f;
+}
+
+.light .selection\:text-bg-dark::selection {
+  color: #ffffff;
+  background-color: #4d7c0f;
+}
+
+.light .neon-glow {
+  box-shadow: 0 0 15px rgba(77, 124, 15, 0.2);
+}
+
+.light .bg-card-dark {
+  background-color: #ffffff;
+}
+
+.light .border-r-primary\/10 {
+  border-right-color: #cbd5e1;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #3d4b20;
+  border-radius: 10px;
+}
